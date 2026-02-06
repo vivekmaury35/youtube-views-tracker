@@ -1,0 +1,25 @@
+# Sensitive files - DO NOT upload these to GitHub
+config.py
+*.env
+
+# API keys and credentials
+api*.txt
+*key*.txt
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test files with real data
+test_with_real_keys.py
